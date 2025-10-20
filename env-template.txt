@@ -1,0 +1,14 @@
+# ResAI Prism API Keys Configuration
+# Copy this file to .env and add your actual API keys
+
+# Google Gemini API Key (Default Provider)
+# Get it from: https://makersuite.google.com/app/apikey
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# DeepSeek API Key
+# Get it from: https://platform.deepseek.com/
+DEEPSEEK_API_KEY=your_deepseek_api_key_here
+
+# OpenAI API Key
+# Get it from: https://platform.openai.com/api-keys
+OPENAI_API_KEY=your_openai_api_key_here
